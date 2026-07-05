@@ -1,0 +1,19 @@
+{
+  "name": "moodboard",
+  "version": "1.0.0",
+  "description": "Collect reference/inspiration images for a keyword or aesthetic into a local folder using a headless Playwright browser (Pinterest or Naver image search), with an auto-generated HTML contact sheet.",
+  "author": {
+    "name": "mini3"
+  },
+  "keywords": [
+    "moodboard",
+    "reference-images",
+    "pinterest",
+    "naver",
+    "playwright",
+    "inspiration",
+    "무드보드",
+    "레퍼런스"
+  ],
+  "license": "MIT"
+}

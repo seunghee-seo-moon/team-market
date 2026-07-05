@@ -1,0 +1,20 @@
+{
+  "name": "team-market",
+  "owner": {
+    "name": "mini3",
+    "email": "mini3551@gmail.com"
+  },
+  "metadata": {
+    "description": "Shared plugin marketplace for the team.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "moodboard",
+      "source": "./plugins/moodboard",
+      "description": "Collect reference/inspiration images for a keyword or aesthetic into a local folder using a headless Playwright browser (Pinterest or Naver image search), with an auto-generated HTML contact sheet.",
+      "version": "1.0.0",
+      "keywords": ["moodboard", "reference-images", "pinterest", "naver", "playwright", "무드보드", "레퍼런스"]
+    }
+  ]
+}
